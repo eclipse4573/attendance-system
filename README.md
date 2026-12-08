@@ -6,10 +6,6 @@ recognising faces from the camera.
 
 Built with Tkinter for the interface and OpenCV's LBPH face recogniser.
 
-## Demo
-
-![Demo](docs/demo.gif)
-
 ## How it works
 
 1. **Add Student** — enter a name and class. The student gets an ID from the database, and the
@@ -26,8 +22,8 @@ Built with Tkinter for the interface and OpenCV's LBPH face recogniser.
 Python 3.9 or newer, and a webcam.
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/<eclipse4573>/<attendance-system>.git
+cd <attendance-system>
 pip install -r requirements.txt
 python app.py
 ```
