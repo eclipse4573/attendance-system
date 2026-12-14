@@ -1,0 +1,14 @@
+# student data and trained model - never commit these.
+Attendance_System.db
+classifier.xml
+student_images/
+attendance/
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+build/
+dist/
+*.spec

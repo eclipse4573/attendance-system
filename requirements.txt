@@ -1,0 +1,6 @@
+# cv2.face (the LBPH recogniser) only exists in the contrib build.
+# do not install plain opencv-python next to this one, they overwrite the same cv2 folder.
+# if cv2.face or cv2.CascadeClassifier is missing after installing, pin opencv-contrib-python<5
+opencv-contrib-python>=4.8
+pillow
+numpy
